@@ -1,0 +1,98 @@
+<!DOCTYPE html>  <!-- Define que estamos usando HTML5-->  
+<html lang="pt-br"> <!-- Define o idioma-->
+<head>
+    <!-- Meta tags (marcações de complemento) -->
+    <meta charset="UTF-8">
+    <!-- tags principais -->
+    <title>Meu Primeiro layout</title>
+    <!-- Links CSS, JS -->
+    <link rel="stylesheet" href="layout.css"> <!--Conecta o CSS Externo-->
+</head>
+<body>
+    <!-- Cabeçalho dentro do Body - parte superior do Site -->
+    <header>
+    <div class="container">
+        <h1 id="meusite">Meu site</h1> <!-- Titulo em destaque -->
+        <nav>
+            <!-- lista não ordenada - SERVE COMO MENU -->
+            <ul>
+                <!-- Itens da lista -->
+                <li><a href="#inicio">inicio</a></li> <!-- <a> links -->
+                <li><a href="#sobre">Sobre</a></li> <!-- <a> links -->
+                <li><a href="#servico">Serviços</a></li> <!-- <a> links -->
+                <li><a href="#contato">Contatos</a></li> <!-- <a> links -->
+                <li><a href="#noticias">noticias</a></li> <!-- <a> links -->
+            </ul>
+        </nav>
+    </div>
+    </header>
+<!-- INÍCIO DO CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <section id="inicio" class="hero">
+            <div class="container">
+            <h2>Bem-vindo ao nosso Site</h2>
+            <p>Este é um exemplo de layout Semântico usando HTML5.</p>
+            <button type="button">Saiba mais</button>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <div class="container">
+            <h2>Sobre nós</h2>
+            <p>Somos especialistas em desenvolvimento web full stack.</p>
+            <button type="button"> Saiba mais </button>
+            </div>
+        </section>
+
+        <section id="servico" class="servico">
+            <div class="container grid-servicos">
+                <div class="card">
+                    <h3>serviço 1</h3>
+                    <p>Descrição do serviço oferecido.</p>
+                </div>
+
+                <div class="card">
+                    <h3>serviço 2</h3>
+                    <p>Descrição do serviço oferecido.</p>
+                </div>
+
+                <div class="card">
+                    <h3>serviço 3</h3>
+                    <p>Descrição do serviço oferecido.</p>
+                </div>
+                
+            </div>
+        </section>
+        <section id="contato" class="contato">
+            <div class="container">
+            <h2>Nossos contatos</h2>
+            <p>email: contatos@gmail.com</p>
+            <p>telefone: (88)676767676767</p>
+            <button type="button"></button>
+            </div>
+        </section>
+
+        <div id= noticias>
+        
+        <section>
+            <article>
+                <h3>Notícia 1</h3>
+                <p>Conteúdo da primeira notícia</p>
+            </article>
+        </section>
+
+        <section>
+            <article>
+                <h3>Notícia 2</h3>
+                <p>Conteúdo da segunda notícia</p>
+            </article>
+        </section>
+        </div>
+
+    </main>
+    <footer>
+        <p>&copy; 2026 - Meu site. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

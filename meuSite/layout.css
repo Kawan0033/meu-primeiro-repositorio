@@ -1,0 +1,149 @@
+/* Reset Básico */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilizando o Body */
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Centralização Padrão */
+.container{
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Estilizando o HEADER */
+header{
+    background-color: #1e293b;
+    color: white;
+    padding: 20px;
+}
+
+/* Estilzar o conteiner dentro do header */
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Estilizando o MENU */
+nav ul{
+    list-style: none; /* Remover marcadores */
+    display: flex; /* Alinhar Horizontalmente */
+    gap: 20px; /* Espaçamento entre itens */
+    margin-top: 10px;
+}
+nav a{
+    color: white;
+    text-decoration: none; /* Remover sublinhado */
+    font-weight: bold; /* largura da fonte */
+    padding: 5px 5px; /* necessário para aparecer o efeito */
+    /* Tempo de transição */
+    transition: all 0.3s ease; /* ease é um efeito suave */
+}
+nav a:hover{ /* Ao passar o mouse por cima */
+    text-decoration: underline;
+    color: yellow;
+    background-color: rgba(255,255, 255, 0.2); /* 20% do preto */
+    border-radius: 8px; /* Arredondar os cantos */
+}
+
+/* Estilizando o Main */
+main{
+    padding: 30px; /* espaço interno */
+}
+section{
+    margin-bottom: 30px;
+}
+article{
+    background-color: #f1f5f9;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+/* Estilizando o Rodapé - Footer */
+footer{
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Criando o Hero Section */
+.hero{
+    background: linear-gradient(to right, #1e3a8a, #2563eb);
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+.hero button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: white;
+    color: #1e3a8a;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.hero button:hover{
+    background: #f0e6e2;
+}
+.sobre{
+    padding: 80px 0;
+    text-align: center;
+}
+
+.sobre button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #1e3a8a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+.sobre button:hover{
+    background: black;
+}
+/* Estilizando a seção Serviços */
+.servico{
+    background-color: #f1f5f9;
+    padding: 80px;
+}
+.grid-servicos{
+    display: grid; /* ativa o sistema de layout Grid */ 
+    /* Criando tres colunas e cada coluna ocupando r1 fação do espaço disponivel */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.card{
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    /* transition: 0.3s ease; */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover{
+    /* transform: translateY(-5px); movendo o card 5px para cima */
+    transform: scale(1.05) translateY(-5px);
+    box-shadow: 0 1000px 20000px rgba(0, 0, 0,);
+    background: #1e3a8a;
+    
+    color: white;
+    /* border: 1px solid pink; */
+}
+.Contato{
+    text-align: left;
+    padding: 20px;
+}
